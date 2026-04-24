@@ -4,6 +4,10 @@ target/
 *.jar
 *.war
 *.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
 
 # IDE
 .classpath
@@ -24,3 +28,18 @@ Thumbs.db
 build/
 dist/
 *.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Virtual machine crash logs
+hs_err_pid*
+hs_err_pid*
+replay_pid*
+>>>>>>> 83699edd238b6d93e9e6211268ee34028433e839
